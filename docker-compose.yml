@@ -3,4 +3,7 @@ services:
     build: ./backend
     ports:
       - "8000:8000"
+    environment:
+      # Lido do .env na raiz do projeto (veja .env.example).
+      TELEPORT_DEBUG: ${TELEPORT_DEBUG:-false}
     restart: unless-stopped
